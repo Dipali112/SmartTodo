@@ -1,4 +1,4 @@
-const API = 'http://localhost:3000/api'
+const API = 'https://smarttodo-ddts.onrender.com/api'
 
 // Token save karo
 function saveToken(token, name) {
