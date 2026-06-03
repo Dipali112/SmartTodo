@@ -32,13 +32,13 @@ async function register() {
     })
     const data = await res.json()
     if (res.ok) {
-      alert('Registered successfully! Ab login karo')
+      alert('Registered successfully! Now you can login')
       showLogin()
     } else {
       alert(data.message)
     }
   } catch (err) {
-    alert('Server se connection nahi ho raha')
+    alert('No connection with server.')
   }
 }
 
@@ -61,7 +61,7 @@ async function login() {
       alert(data.message)
     }
   } catch (err) {
-    alert('Server se connection nahi ho raha')
+    alert('No connection with server.')
   }
 }
 
@@ -96,7 +96,7 @@ async function addTask() {
       alert(data.message)
     }
   } catch (err) {
-    alert('Server se connection nahi ho raha')
+    alert('No connection with server.')
   }
 }
 
@@ -125,7 +125,7 @@ async function loadTasks() {
     renderSection('tomorrowList', tomorrowTasks, false)
 
   } catch (err) {
-    alert('Server se connection nahi ho raha')
+    alert('No connection with server.')
   }
 }
 
